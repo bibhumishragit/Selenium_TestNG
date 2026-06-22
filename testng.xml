@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite">
+
+    <listeners>
+        <listener class-name="listeners.mylistener"/>
+    </listeners>
+
+    <test name="TestNG_Test">
+        <classes>
+            <class name="test_TestNG.testing_data"/>
+        </classes>
+    </test>
+</suite>

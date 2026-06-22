@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="Selenium_Project" />
+          <option value="Selenium_Project" />
+          <option value="Selenium_TestNG" />
+          <option value="Selenium_TestNG" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="com.fasterxml.jackson.core:jackson-core:2.19.2" />
+          <option value="org.apache.logging.log4j:log4j-core:3.0.0-beta3" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.19.2" />
+          <option value="org.apache.logging.log4j:log4j-core:3.0.0-beta3" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
